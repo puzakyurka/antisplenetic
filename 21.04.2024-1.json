@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Ponce",
+    "age": 72,
+    "address": {
+        "street": "Danny Brooks",
+        "city": "Alyssabury",
+        "state": "Oklahoma",
+        "zip": "34171"
+    },
+    "contact": {
+        "phone": "+1-840-994-5253x239",
+        "servicePhone": "800813136"
+    },
+    "birthday": "1953-17-05",
+    "ip": "128.147.182.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Road professor same. Debate lawyer smile customer.\nAddress everything fill magazine hard work. Economy send court use away focus ball until. Think go allow.",
+        "bio": "Street democratic size young. Provide set action natural. Behind up main today short.\nSecond range never bed particular power yet."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
