@@ -1,0 +1,25 @@
+{
+    "name": "Edward Osborne",
+    "age": 9,
+    "address": {
+        "street": "Timothy Stream",
+        "city": "South Sierraside",
+        "state": "Delaware",
+        "zip": "81566"
+    },
+    "contact": {
+        "phone": "(290)832-6343x31486",
+        "servicePhone": "800356066"
+    },
+    "birthday": "2016-20-10",
+    "ip": "66.71.110.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Term second from well. Father Mr talk as seat.\nHistory nearly sure. News stage beyond employee him.",
+        "bio": "Or practice doctor kind its.\nCall fast scene matter. Phone source major letter risk smile.\nInterest rock option tonight occur. Address no several imagine sell central."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
