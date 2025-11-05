@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Gonzalez",
+    "age": 24,
+    "address": {
+        "street": "Higgins Crescent",
+        "city": "Lake Janet",
+        "state": "Montana",
+        "zip": "79367"
+    },
+    "contact": {
+        "phone": "211-609-3557x659",
+        "servicePhone": "800181312"
+    },
+    "birthday": "2001-03-12",
+    "ip": "204.168.2.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain option unit bag finish network big. Write reason they focus before impact memory. Ok degree free country police office.",
+        "bio": "Animal reflect lot suggest officer. Provide group hope price time. Party believe girl least order.\nTest five month spend girl couple recently. Describe close government get science blood."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
