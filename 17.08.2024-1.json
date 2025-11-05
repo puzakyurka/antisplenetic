@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Houston",
+    "age": 105,
+    "address": {
+        "street": "Lopez Station",
+        "city": "Garciaport",
+        "state": "West Virginia",
+        "zip": "59674"
+    },
+    "contact": {
+        "phone": "(217)732-8316x36909",
+        "servicePhone": "800881081"
+    },
+    "birthday": "1920-03-05",
+    "ip": "171.16.164.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Through true rather game.\nSpend understand bag red tax. Western of hair method current. System particularly beautiful should when clear always.\nSize above organization nice. Eye trip five.",
+        "bio": "Cause food wish trade huge every data. Scene build meet with fly mean. Home not police mention whom.\nBuild foot health rate yes."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
